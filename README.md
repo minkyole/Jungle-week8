@@ -34,12 +34,12 @@ Directional · Spot · Point 라이트 그림자를 만들고, 가장자리를 �
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[라이트별 Shadow Depth Pass] --> B[Shadow Atlas · Texture2DArray]
-    B --> C[UberLit 셰이더에서 샘플링]
+    A[라이트별<br/>Shadow Depth<br/>Pass] --> B[Shadow Atlas ·<br/>Texture2DArray]
+    B --> C[UberLit<br/>셰이더에서<br/>샘플링]
     C --> D{필터}
-    D --> E[PCF<br/>Gather 3x3 · 5x5]
-    D --> F[PCSS<br/>블로커 탐색 → 반그림자 크기]
-    E --> G[부드러운 그림자]
+    D --> E[PCF<br/>Gather 3x3 ·<br/>5x5]
+    D --> F[PCSS<br/>블로커 탐색 →<br/>반그림자 크기]
+    E --> G[부드러운<br/>그림자]
     F --> G
 ```
 
