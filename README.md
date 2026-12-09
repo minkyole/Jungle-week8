@@ -33,7 +33,7 @@ Directional · Spot · Point 라이트 그림자를 만들고, 가장자리를 �
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[라이트별 Shadow Depth Pass] --> B[Shadow Atlas · Texture2DArray]
     B --> C[UberLit 셰이더에서 샘플링]
     C --> D{필터}
