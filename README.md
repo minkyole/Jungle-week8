@@ -21,11 +21,11 @@ Directional · Spot · Point 라이트 그림자를 만들고, 가장자리를 �
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🗺️ | **Shadow Map** | Spot Light 섀도우맵, Shadow Atlas 병합 |
-| 🌫️ | **필터링** | PCF(Directional · Spot · Point), PCSS, Soft Transition, CSM PCF/PCSS |
-| ⚡ | **최적화** | Gather 3x3 / 5x5, Texture2DArray 기반 샘플링 |
+| 🗺️ | **Shadow Map** | Spot Light 섀⁠도⁠우⁠맵, Shadow Atlas 병⁠합 |
+| 🌫️ | **필⁠터⁠링** | PCF(Directional · Spot · Point), PCSS, Soft Transition, CSM PCF/PCSS |
+| ⚡ | **최⁠적⁠화** | Gather 3x3 / 5x5, Texture2DArray 기⁠반 샘⁠플⁠링 |
 
 > 📂 **주요 파일:** `UberLit.hlsl`, `Renderer.*`, `SettingsPanel.cpp`
 
@@ -53,9 +53,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| VirtualExplorer7613, Hminnim, minkyole, 2eelee | 17개 (merge 제외) |
+| VirtualExplorer7613, Hminnim, minkyole, 2eelee | 17개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week8/releases/tag/v1.0)
 
